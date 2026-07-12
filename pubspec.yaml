@@ -1,0 +1,87 @@
+name: flexify
+description: "A clean, reusable mid-size Flutter project template."
+publish_to: 'none'
+
+version: 4.0.16+416
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # DI
+  get_it: ^8.0.2
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Connectivity
+  connectivity_plus: ^6.1.1
+
+  # Local DB + migrations
+  drift: ^2.20.2
+  sqlite3_flutter_libs: ^0.5.42
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  sqflite: ^2.3.0
+
+  # Secure storage
+  flutter_secure_storage: ^10.0.0
+
+  # HTTP client
+  dio: ^5.7.0
+  http_parser: ^4.0.0
+
+  # State management
+  flutter_bloc: ^9.0.0
+
+  # Utilities
+  equatable: ^2.0.5
+  intl: ^0.19.0
+  permission_handler: 11.3.0
+
+  # App version info
+  package_info_plus: ^8.0.0
+  device_info_plus: ^11.0.0
+
+  # In-app update (Google Play)
+  in_app_update: ^4.2.3
+
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_messaging: 15.2.10
+  firebase_analytics: ^11.4.1
+  firebase_crashlytics: ^4.3.1
+  flutter_local_notifications: 20.1.0
+
+  shared_preferences:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.20.2
+  build_runner: ^2.4.13
+  mocktail: ^1.0.4
+  flutter_launcher_icons: ^0.13.1
+  patrol: ^4.6.1
+  patrol_finders: ^3.5.0
+
+flutter:
+  uses-material-design: true
+
+patrol:
+  app_name: ProChat
+  android:
+    package_name: com.bcstep.prochat
+  ios:
+    bundle_id: com.bcstep.prochat
+
+dependency_overrides:
+  path_provider_foundation: 2.4.1
